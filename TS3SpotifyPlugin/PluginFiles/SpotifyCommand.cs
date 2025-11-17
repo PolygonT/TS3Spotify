@@ -462,7 +462,7 @@ public class SpotifyCommand : IBotPlugin
 
    //          args += " -u " + email;
 			// args += " -p " + password;
-            args += " -k BQCxrIIUmsikxdFUFe0lqrKswrjFRSZV7Pcx8gwMDeFH97Mnnh2tHprHxc8BVUtUIYTG1rJurNHww7yJ7WIEqr8mYylfn94fWX3E9RvwpQdaOYdVsPXcJ3P3-rDtKBVvA5-j5uZ9ph5aocIZLyH9gAtpYJlpZ0ob1wvyVavtOTSU8vXvtL7s7RwpgWh1-51ZHjkegla3_b8FlB_kXAqrC56a7ZFoy-a4qTMfQ8gt1uBA28l-gIBApld03FsS"
+            args += " -k BQCxrIIUmsikxdFUFe0lqrKswrjFRSZV7Pcx8gwMDeFH97Mnnh2tHprHxc8BVUtUIYTG1rJurNHww7yJ7WIEqr8mYylfn94fWX3E9RvwpQdaOYdVsPXcJ3P3-rDtKBVvA5-j5uZ9ph5aocIZLyH9gAtpYJlpZ0ob1wvyVavtOTSU8vXvtL7s7RwpgWh1-51ZHjkegla3_b8FlB_kXAqrC56a7ZFoy-a4qTMfQ8gt1uBA28l-gIBApld03FsS";
 		}
 
 		public void stopProcess()
